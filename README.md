@@ -2,6 +2,12 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+Create a `.env.local` file in the project root and set:
+
+```bash
+OPENAI_API_KEY=your_openai_api_key_here
+```
+
 First, run the development server:
 
 ```bash
